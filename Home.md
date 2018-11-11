@@ -1,6 +1,6 @@
 ![](https://www.dreamstime.com/grayscale-photo-great-sphinx-giza-public-domain-image-free-127649687)
 
-Eleutheria – created by Brandon Peterson, Peter Baronas, and Jeremy Amsler
+Eleutheria – a text based game created by Brandon Peterson, Peter Baronas, and Jeremy Amsler
 
 From the Greek word "ἐλευθερία" (capitalized Ἐλευθερία; Attic Greek pronunciation: [eleu̯tʰeˈria]), transliterated as eleutheria, is an Ancient Greek term for, and personification of, liberty. (reference Wikipedia)
 
