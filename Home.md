@@ -16,22 +16,21 @@ Location Five-Sfinge | thisavrós domátio- (Greek translation treasure room).
 NOTE: this location is only available once the player successfully places the correct objects in the initial four locations.
 
 Initial objects by Location:
-Room of Metatron | Nowhere-Philosopher's Stone, Staff of Wenge, Key of Centaurus
-Room of Tartarus-Staff of Bubinga, Platinum Challace, Key of Anubis
-Room of Cosmos (Light)-Flower, Gold Talisman, Key of Laburinthos
-Room of Elysian (Elysian Fields)-Staff of Paduk, Rod of Asclepius, Ball of Thread
-Treasure Room of Sfinge-Painting depicting the painting title "SwordQuest" (Atari game)
-it contains the riddle of Sfinge "One Door can lead us in, and others out, depending on your perspective. What perspective are you looking from? -Sfinge"
+Metatron | Nowhere-Philosopher's Stone, Staff of Wenge, Key of Centaurus
+Tartarus-Staff of Bubinga, Platinum Challace, Key of Anubis
+Cosmos (Light)-Flower, Gold Talisman, Key of Laburinthos
+Elysian Fields-Staff of Paduk, Rod of Asclepius, Ball of Thread
+Thisavrós Domátio (Sfinge) 
 
 Mapping Correct Objects by Location:
-Metatron-flower, Staff of Paduk
-Taratrus-Rod of Asclepius, Key of Laburinthos
-Cosmos (Light)-Philosopher's Stone, Staff of Wenge
-Elysian Fields-Key of Anubis, Staff of Bubinga
+Metatron- Flower, Staff of Paduk
+Taratrus- Philosopher's Stone, Ball of Thread
+Cosmos (Light)- Staff of Wenge Key of Anubis
+Elysian Fields-Key of Centaurus, Gold Talisman
 
 Navigation:
 
-Easter Eggs: 
+Easter Eggs: idea of adding the ruby (found in Metatron loose brick the wall (description)), placing it in Thisavros Domatio room before answering |  solving the final riddle of Sfinge. The correct loose brick is controlled by a randomized number. If the player starts the game and the randomized number is 1, 25, 50, or 100, the ruby drops out of the wall. 
 
 Code | UML: 
 
