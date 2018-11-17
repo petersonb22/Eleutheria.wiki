@@ -74,3 +74,10 @@ IIS-brings you to Realm of Hades
 
 from Cosmos:
 IIIW-brings you back to Tartarus
+
+Clues awarded by location-upon placing the two correct objects in the correct location:
+Metatron-ps
+Tartarus-a
+Cosmos-ble
+Elysian Fields-ri
+the letters spell out ble psari or "blue fish" translated from Greek. This is the solution to the riddle of Sfinge at the end of the game. Sfinge room description has two pools...with one fish, another pool with another fish, one of the fish is red, so the answer is blue fish (Dr. Seuss).
