@@ -64,3 +64,13 @@ NE-brings you to Cosmos | Light
 SW-brings you to Elysian Fields
 SE-brings you to Sfinge's Treasure Room-NOTE, if the correct items are not in locations I through III, a message is displayed stating "this location is not accessible". 
 
+from Tartarus: 
+
+IISW-brings you to Nowhere | Metatron
+IIE-brings you to Cosmos | Light
+IIN-brings you to the Den of Orthrus
+IIW-brings you to Typhon's Chamber
+IIS-brings you to Realm of Hades
+
+from Cosmos:
+IIIW-brings you back to Tartarus
