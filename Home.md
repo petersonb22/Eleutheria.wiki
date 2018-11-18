@@ -43,6 +43,37 @@ Elysian Fields-Key of Centaurus, Gold Talisman
 
 Navigation:
 
+Inventory (Code-rough draft):
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Scanner;
+
+// the player's inventory in Eleutheria is handled by an ArrayList, "playerInv"  
+    public static void main(String args[]) {
+        ArrayList playerInv = new ArrayList();
+
+//discuss with Peter the ControlLoop (Player UI) to determine how the locations are described in the game. A working example is provided to demonstrate
+
+System.out.println ("You are in Metatron. The location contains a Staff of Wenge on the far right wall of the room.");
+
+//capture keyboard input from the player. Discuss with Peter on the command UI
+        Scanner command = new Scanner (System.in);
+//create a new Scanner object, called command
+        String 
+        System.out.print("Enter a command");
+        command = scanner.next();
+
+//code to add an item to player inventory (playerInv)
+if (command.equals ("Pickup Staff of Wenge")){
+system.out.println("you pickup the Staff of Wenge");
+playerInv.add("Staff of Wenge");
+
+//code to drop an item from the player inventory (playerInv)
+playerInv.remove("Staff of Wenge"); 
+
+//code to view the items in player inventory (playerInv)
+system.out.println(playerInv);
+
 Easter Eggs: idea of adding the ruby (found in Metatron loose brick the wall (description)), placing it in Thisavros Domatio room before answering |  solving the final riddle of Sfinge. The correct loose brick is controlled by a randomized number. If the player starts the game and the randomized number is 1, 25, 50, or 100, the ruby drops out of the wall. 
 
 Code | UML: 
