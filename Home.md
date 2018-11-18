@@ -78,7 +78,7 @@ public static void main(String[] args)
 	Item KeyofAnubis = new Item ("KA", "the key bears a picture of a jackal");
 	Item Flower = new Item ("FW", "a flower, purple in color");
 	Item GoldTalisman = new Item ("GT", "the talisman is made of 18K solid gold, studded with 12 diamonds and the birthstones of the twelve zodiac signs");
-	Item KeyofLaburinthos = new Item ("KL", "enterance to Daedalus");
+	Item KeyofLaburinthos = new Item ("KL", "entrance to Daedalus");
 	Item StaffofPadauk = new Item ("SP", "a staff with reddish orange coloration");
 	Item RodofAsclepius = new Item ("RA", "a serpent entwined rod");
 	Item BallofThread = new Item ("BT", "a gift from Ariadne");
