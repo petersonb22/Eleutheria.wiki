@@ -1,5 +1,5 @@
 Eleutheria – a text based game concept created by Brandon Peterson, Peter Baronas, and Jeremy Amsler (version 1.0)
-(last revision 11/29/18)
+(last revision 12/09/18)
 
 From the Greek word "ἐλευθερία" (capitalized Ἐλευθερία; Attic Greek pronunciation: [eleu̯tʰeˈria]), transliterated as eleutheria, is an Ancient Greek term for, and personification of, liberty. 
 
